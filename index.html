@@ -1,0 +1,212 @@
+<!doctype html>
+
+<html lang="uk">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Гурт «Грим та Грім»</title>
+  <meta name="description" content="Якісний опис для Гурт «Грим та Грім»">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="./images/background.webp">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+
+<body>
+  <header class="header">
+    <div class="container container--wider container-header">
+      <div class="container-logo"><a class="logo" href="#">G&G</a></div>
+      <nav class="menu" id="menu">
+        <a class="menu-toggle" id="menuToggle" href="#">
+          <svg class="icon-open" width="24" height="24" viewBox="0 0 24 24" fill="none"
+            xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 6H20M4 12H20M4 18H20" stroke="#ffffff" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+          <svg class="icon-close" width="24" height="24" viewBox="0 0 24 24" fill="none"
+            xmlns="http://www.w3.org/2000/svg">
+            <path fill-rule="evenodd" clip-rule="evenodd"
+              d="M5.29289 5.29289C5.68342 4.90237 6.31658 4.90237 6.70711 5.29289L12 10.5858L17.2929 5.29289C17.6834 4.90237 18.3166 4.90237 18.7071 5.29289C19.0976 5.68342 19.0976 6.31658 18.7071 6.70711L13.4142 12L18.7071 17.2929C19.0976 17.6834 19.0976 18.3166 18.7071 18.7071C18.3166 19.0976 17.6834 19.0976 17.2929 18.7071L12 13.4142L6.70711 18.7071C6.31658 19.0976 5.68342 19.0976 5.29289 18.7071C4.90237 18.3166 4.90237 17.6834 5.29289 17.2929L10.5858 12L5.29289 6.70711C4.90237 6.31658 4.90237 5.68342 5.29289 5.29289Z"
+              fill="#ffffff" />
+          </svg>
+        </a>
+        <ul class="menu-list">
+          <li><a class="link-menu" href="#hero">Про гурт</a></li>
+          <li><a class="link-menu" href="#concerts">Концерти</a></li>
+          <li><a class="link-menu" href="#about">Галерея</a></li>
+          <li><a class="link-menu" href="#contact">Контакти</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section-hero" id="hero">
+      <div class="container container-hero">
+        <h1 class="title-hero text-shadow">Гурт «Грим та Грім»</h1>
+        <p class="text-shadow">Справжній український рок, який гуркоче в серці.</p>
+        <p class="text-shadow">«Грим та Грім» — це поєднання <span class="text-accent">потужних</span> гітарних
+          рифів,
+          чесних текстів і
+          вибухової енергії сцени. Ми граємо для тих, хто цінує живий звук, свободу та силу музики.</p>
+        <p class="text-shadow"><span class="text-accent">Наші концерти</span> — це завжди контакт з залом, драйв і
+          емоції. Приєднуйся до
+          нас на найближчих виступах і відчуй цей саунд наживо!</p>
+        <button class="button-accent mt-1" type="button">Замовити квиток</button>
+      </div>
+    </section>
+
+    <section class="section-concerts mt-4" id="concerts">
+      <div class="container">
+        <table class="table-concerts">
+          <caption>Найближчі концерти</caption>
+          <thead>
+            <tr>
+              <th data-cell="city">Місто / Заклад</th>
+              <th data-cell="seats">К-сть місць</th>
+              <th data-cell="date">Дата і час</th>
+              <th data-cell="actions">Замовлення</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td data-cell="city">Київ — Docker-G Pub</td>
+              <td data-cell="seats">250</td>
+              <td data-cell="date">03.03.2026, 19:00</td>
+              <td><button class="button-secondary" type="button">Замовити квиток</button></td>
+            </tr>
+            <tr>
+              <td data-cell="city">Львів — !FESTrepublic</td>
+              <td data-cell="seats">250</td>
+              <td data-cell="date">03.03.2026, 19:00</td>
+              <td><button class="button-secondary" type="button">Замовити квиток</button></td>
+            </tr>
+            <tr>
+              <td data-cell="city">Київ — Docker-G Pub</td>
+              <td data-cell="seats">250</td>
+              <td data-cell="date">03.03.2026, 19:00</td>
+              <td><button class="button-secondary" type="button">Замовити квиток</button></td>
+            </tr>
+            <tr>
+              <td data-cell="city">Київ — Docker-G Pub</td>
+              <td data-cell="seats">250</td>
+              <td data-cell="date">03.03.2026, 19:00</td>
+              <td><button class="button-secondary" type="button">Замовити квиток</button></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section-members mt-6" id="members">
+      <div class="container">
+        <h2 class="subtitle text-center">Учасники гурту</h2>
+        <div class="cards-members mt-2">
+          <figure class="card-member">
+            <img src="./images/member1.webp" alt="Name Surname" height="180" width="100%">
+            <figcaption class="text-secondary">Максим — гітара</figcaption>
+          </figure>
+          <figure class="card-member">
+            <img src="./images/member2.webp" alt="Name Surname" height="180" width="100%">
+            <figcaption class="text-secondary">Олена — вокал</figcaption>
+          </figure>
+          <figure class="card-member">
+            <img src="./images/member3.webp" alt="Name Surname" height="180" width="100%">
+            <figcaption class="text-secondary">Тарас — барабани</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-about mt-6" id="about">
+      <div class="container">
+        <h2 class="subtitle">Наша історія</h2>
+        <img class="img-about" src="./images/about.webp" alt="G&G Концерт" width="700" height="400">
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quisquam dignissimos at reiciendis. Debitis quidem
+          mollitia quo? Sit, aliquam soluta. Minus a, voluptate adipisci, animi veniam corrupti id quasi voluptates quas
+          sint repellendus. Repellat error aut nesciunt neque! Exercitationem corporis, ullam placeat repudiandae,
+          fugit, autem porro asperiores temporibus architecto repellendus nemo.</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sequi assumenda, tenetur accusantium perferendis,
+          sed voluptatibus vitae saepe adipisci fugit at quaerat earum consequuntur sapiente consequatur ratione numquam
+          voluptatum non temporibus!</p>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Sed necessitatibus sapiente qui! Magnam, magni
+          reiciendis blanditiis repudiandae accusantium impedit voluptatem?</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eius alias natus sunt delectus hic quaerat laborum
+          nostrum nam? Ut, eligendi enim sed qui iusto dolore?</p>
+      </div>
+    </section>
+
+    <section class="section-contact" id="contact">
+      <div class="container">
+        <h2 class="subtitle text-center">Зв'яжись з нами</h2>
+        <p class="text-secondary text-center">Хочеш заказати виступ або маєш питання? Пиши!</p>
+        <div class="container-contact mt-4">
+          <form class="form-contact" action="/submit-contact-form" name="contactForm" method="post">
+            <div class="row">
+              <div class="col">
+                <label for="name" class="text-sm">Ім'я</label>
+                <input type="text" id="name" name="name" class="mt-05" required />
+              </div>
+              <div class="col">
+                <label for="email" class="text-sm">E-mail</label>
+                <input type="email" id="email" name="email" class="mt-05" required />
+              </div>
+            </div>
+            <div class="row mt-1">
+              <div class="col">
+                <label for="message" class="text-sm">Повідомлення</label>
+                <textarea id="message" name="message" class="mt-05" rows="3" placeholder="Розкажи про свої ідеї..."
+                  required></textarea>
+              </div>
+            </div>
+            <button class="button-secondary mt-2" id="btnContactForm" type="submit">Відправити</button>
+          </form>
+          <div class="card-location">
+            <h3 class="subtitle--small">Наше місцезнаходження</h3>
+            <div class="container-map">
+              <!-- видалив <iframe> через -23% у категорії "Best Practices" у Lighthouse -->
+              <a href="https://www.google.com/maps/@49.9772659,36.2973466,11z" class="button-primary"
+                target="_blank">Відкрити карту</a>
+              <img class=" img-map mt-1" src="./images/map.webp" width="100%" height="250"
+                alt="Карта з нашим місцезнаходженням">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="row space-between">
+        <p class="text-sm">&copy; 2026 «Грим та Грім». Всі права захищені.</p>
+        <ul class="list-socials">
+          <li><a class="text-sm" href="https://instagram.com/">Instagram</a></li>
+          <li><a class="text-sm" href="https://youtube.com/">YouTube</a></li>
+          <li><a class="text-sm" href="https://facebook.com/">Facebook</a></li>
+        </ul>
+      </div>
+      <div class="row contacts-now">
+        <a href="mailto:booking@lotoplay">booking@lotoplay</a>
+        <a href="tel:+380991234567">+38 (099) 123-45-67</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-info" id="modal">
+    <b>Заявку створено!</b>
+    <p class="text-secondary">Очікуйте, ми Вам скоро передзвонимо.</p>
+    <button class="modal-button" id="btnModalClose">
+      <svg class="icon-close" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path fill-rule="evenodd" clip-rule="evenodd"
+          d="M5.29289 5.29289C5.68342 4.90237 6.31658 4.90237 6.70711 5.29289L12 10.5858L17.2929 5.29289C17.6834 4.90237 18.3166 4.90237 18.7071 5.29289C19.0976 5.68342 19.0976 6.31658 18.7071 6.70711L13.4142 12L18.7071 17.2929C19.0976 17.6834 19.0976 18.3166 18.7071 18.7071C18.3166 19.0976 17.6834 19.0976 17.2929 18.7071L12 13.4142L6.70711 18.7071C6.31658 19.0976 5.68342 19.0976 5.29289 18.7071C4.90237 18.3166 4.90237 17.6834 5.29289 17.2929L10.5858 12L5.29289 6.70711C4.90237 6.31658 4.90237 5.68342 5.29289 5.29289Z"
+          fill="#ffffff" />
+      </svg>
+    </button>
+  </div>
+  <script src="./script.js"></script>
+</body>
+
+</html>
