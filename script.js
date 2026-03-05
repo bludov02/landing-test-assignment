@@ -6,6 +6,7 @@ const menu = document.getElementById('menu');
 const modal = document.getElementById('modal');
 const btnModalClose = document.getElementById('btnModalClose');
 
+const contactForm = document.getElementById('contactForm');
 const btnContactForm = document.getElementById('btnContactForm');
 
 menuToggle.addEventListener('click', (e) => {
@@ -18,7 +19,7 @@ btnModalClose.addEventListener('click', (e) => {
   modal.remove();
 });
 
-btnContactForm.addEventListener('click', (e) => {
+contactForm.addEventListener('submit', (e) => {
   e.preventDefault();
   modal.classList.toggle('is-shown');
 });
